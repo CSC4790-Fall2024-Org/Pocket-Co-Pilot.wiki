@@ -1,0 +1,6 @@
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 8/27 | Brainstorming different ideas for projects  | OC  | 30  |
+| 8/28 | Solidifying project idea  | IC  | 15  |
+| 8/30  | Researching APIs and different information that can be accessed  | OC  | 30  |
+| 9/3  | Creating the project on GitHub and the Repository | OC  | 60  |
