@@ -4,3 +4,4 @@
 | 8/28 | Solidifying project idea  | IC  | 15  |
 | 8/30  | Researching APIs and different information that can be accessed  | OC  | 30  |
 | 9/3  | Creating the project on GitHub and the Repository | OC  | 60  |
+| 9/3  | Work on project abstract and workshop application name | OC  | 15 |
