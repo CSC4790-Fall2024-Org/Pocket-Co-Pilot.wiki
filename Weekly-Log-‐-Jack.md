@@ -6,6 +6,6 @@
 | 9/3  | Creating the project on GitHub and the Repository | OC  | 60  |
 | 9/3  | Work on project abstract and workshop application name | OC  | 15 |
 | 9/4  | Update the project abstract and add demo 1 tasks | IC  | 30 |
-| 9/6  | Update the project abstract and add demo 1 tasks | IC  | 30 |
+| 9/6  | Created User stories, model storming, and figuring out IOS vs Android | IC  | 45 |
 
 
