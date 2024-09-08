@@ -1,4 +1,4 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/5 | Talk about different approaches for tech stack and accomplishing user stories  | OC  | 30  |
-| 9/8 | Learning the reading of METARs and aviation information  | OC  | 60  |
+| 9/8 | Learning the reading of METARs and aviation information, Establish ground rules  | OC  | 60  |
