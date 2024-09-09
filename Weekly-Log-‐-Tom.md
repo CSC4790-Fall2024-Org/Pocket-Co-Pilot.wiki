@@ -5,3 +5,4 @@
 | 8/29  | Researching APIs related to necessary information  | OC  | 30  |
 | 9/3  | Finalizing project abstract + posting abstract and weekly log | OC  | 45  |
 | 9/6  | Created user stories, model storming and IOS vs Android | IC  | 45  |
+| 9/9  | Created wireframe and started powerpoint presentation | IC  | 50  |
