@@ -9,3 +9,4 @@
 | 9/6  | Created User stories, model storming, and figuring out IOS vs Android | IC  | 45 |
 | 9/8  | Research feasibility with speech recognition and different APIs | OC  | 45 |
 | 9/9  | Set up sprint planning and completed wireframe | IC  | 45 |
+| 9/11  | Further research and decide tech stack | IC  | 45 |
