@@ -8,3 +8,4 @@
 | 9/8  | Speech and API Research | OC  | 45  |
 | 9/9  | Created wireframe and started powerpoint presentation | IC  | 50  |
 | 9/11  | Research and determine tech stack | IC  | 45  |
+| 9/13  | Draft release 1 content and finalize name | OC  | 40  |
