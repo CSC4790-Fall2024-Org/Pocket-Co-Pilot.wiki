@@ -1,1 +1,1 @@
-*Placeholder*
+The two main risks identified for the project are the risk of going out-of-scope and the risk of unsecured data, especially regarding location data.  
