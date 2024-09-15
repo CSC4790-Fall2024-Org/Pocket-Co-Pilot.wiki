@@ -9,3 +9,4 @@
 | 9/9  | Created wireframe and started powerpoint presentation | IC  | 50  |
 | 9/11  | Research and determine tech stack | IC  | 45  |
 | 9/13  | Draft release 1 content and finalize name | OC  | 40  |
+| 9/15  | Post content for release 1 and assist with presentation | OC  | 90 |
