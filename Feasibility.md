@@ -1,1 +1,1 @@
-*Placeholder*
+Intended for solo pilots, Pocket Co-pilot will be a mobile application created using Javascript in Visual Studio.  We anticipate using the React Native framework combined with several third-party APIs to get information regarding current weather, airport details, and finding the closest airports.  Anticipated challenges with the development of the application are implementing text-to-speech, having multiple APIs work together, and accessing and using the iPhone hardware for geolocation.
