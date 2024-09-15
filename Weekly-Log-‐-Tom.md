@@ -7,3 +7,4 @@
 | 9/6  | Created user stories, model storming and IOS vs Android | IC  | 45  |
 | 9/8  | Speech and API Research | OC  | 45  |
 | 9/9  | Created wireframe and started powerpoint presentation | IC  | 50  |
+| 9/11  | Research and determine tech stack | IC  | 45  |
