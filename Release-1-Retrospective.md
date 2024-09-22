@@ -1,1 +1,1 @@
-Our team productively and effectively completed release 1 which will help to set up our team for future success. We have compiled all the supporting documents needed to begin the development of our application.
+Our team productively and effectively completed release 1 which will help to set up our team for future success. We have compiled all the supporting documents needed to begin the development of our application. Improvement can be made to learn the framework better and start working more efficiently.
