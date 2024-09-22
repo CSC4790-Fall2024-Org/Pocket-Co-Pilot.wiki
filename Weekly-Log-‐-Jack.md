@@ -11,4 +11,6 @@
 | 9/9  | Set up sprint planning and completed wireframe | IC  | 45 |
 | 9/11  | Further research and decide tech stack | IC  | 45 |
 | 9/13  | Finalize tech stack and finalize release 1 assignment | OC  | 30 |
-| 9/15  | Finish putting together release 1 information and put presentation together | OC  | 90 |
+| 9/15  | Finish putting together release 1 information and put the presentation together | OC  | 90 |
+| 9/19  | Refresh skills with Javascript and React Native | OC  | 30 |
+| 9/22  | Work on release 2 planning | OC  | 30 |
