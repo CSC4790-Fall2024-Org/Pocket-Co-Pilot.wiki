@@ -11,7 +11,7 @@
 | 9/13  | Draft release 1 content and finalize name | OC  | 40  |
 | 9/15  | Post content for release 1 and assist with presentation | OC  | 90 |
 | 9/19  | Brush up on Javascript and React Native | OC  | 30 |
-| 9/22  | Post content for release 1 and assist with presentation | OC  | 90 |
+| 9/22  | Work on Release 2 planning | OC  | 30 |
 | 9/23  | Brush up on Javascript and React Native | OC  | 30 |
 | 9/25  | Post content for release 1 and assist with presentation | OC  | 90 |
 | 9/29  | Brush up on Javascript and React Native | OC  | 30 |
