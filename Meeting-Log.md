@@ -6,5 +6,7 @@
 | 9/15 | Make sure all release 1 tasks are complete and finalize the name of the application  | OC  | 60  |
 | 9/18 | Sprint 1 retrospective | IC  | 15 |
 | 9/20 | Sprint planning and task allocation | OC  | 60  |
+| 9/29 | Checking up on progress and determining progress for next week | OC  | 60  |
+
 
 
