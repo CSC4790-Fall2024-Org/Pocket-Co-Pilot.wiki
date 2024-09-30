@@ -14,3 +14,7 @@
 | 9/15  | Finish putting together release 1 information and put the presentation together | OC  | 90 |
 | 9/19  | Refresh skills with Javascript and React Native | OC  | 30 |
 | 9/22  | Work on release 2 planning | OC  | 30 |
+| 9/23  | Find tutorial to mitigate issues with ExpoGo and React | IC  | 45 |
+| 9/25  | Keep doing the tutorial | OC  | 30 |
+| 9/27  | Figuring out issues with tutorial and working through it | IC  | 30 |
+| 9/29  | Sprint planning to distribute tasks | OC  | 30 |
