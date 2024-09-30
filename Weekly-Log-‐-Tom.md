@@ -15,4 +15,4 @@
 | 9/23  | Absent from class - began research on abstraction layer creation | OC  | 30 |
 | 9/25  | Found walkthrough for abstraction layer and connecting APIs | OC  | 45 |
 | 9/27  | Began coding abstraction layer | IC  | 45 |
-| 9/29  | Brush up on Javascript and React Native | OC  | 30 |
+| 9/29  | Task distribution and sprint planning | OC  | 30 |
