@@ -18,3 +18,7 @@
 | 9/25  | Keep doing the tutorial | OC  | 30 |
 | 9/27  | Figuring out issues with tutorial and working through it | IC  | 30 |
 | 9/29  | Sprint planning to distribute tasks | OC  | 30 |
+| 9/30  | Continuing the tutorial and setting up google cloud API | IC  | 30 |
+| 10/1  | Set up google cloud and working towards finishing tutorial | OC  | 30 |
+
+
