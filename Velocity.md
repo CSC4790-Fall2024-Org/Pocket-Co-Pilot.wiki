@@ -1,4 +1,4 @@
-Release 2 is on track to address 2 of our user story points:
+Release 2 of Pocket CoPilot is on track to address the primary two of our user story points:
 - Receiving accurate flight information
 - Asking for information by speaking to device
 
