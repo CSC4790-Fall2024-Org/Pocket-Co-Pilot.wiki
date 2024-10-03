@@ -16,3 +16,5 @@
 | 9/25  | Found walkthrough for abstraction layer and connecting APIs | OC  | 45 |
 | 9/27  | Began coding abstraction layer | IC  | 45 |
 | 9/29  | Task distribution and sprint planning | OC  | 30 |
+| 9/30  | Continued walkthrough of API use | IC  | 40 |
+| 10/2  | Did writeups on AI Usage and Velocity | OC  | 30 |
