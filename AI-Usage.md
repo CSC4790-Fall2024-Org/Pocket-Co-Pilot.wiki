@@ -1,5 +1,1 @@
-Usage so far:
-
-Pros:
-
-Cons:
+Our team utilizes AI, specifically ChatGPT and GitHub CoPilot, to assist with the writing and debugging of our code.  For this task, the AI can produce relatively accurate code quickly, allowing for easier and quicker development.  However, sufficient guidance and oversight are required when doing this, as the AI tool can occasionally produce incorrect or illogical code, or the produced code may not work as originally intended.  AI is used to augment our team’s coding ability, not supplement it.  Writing of release documents, weekly logs, and wiki pages is done without AI input or formatting for several reasons.  The main reasons why generative AI is not used by our team for write-ups are: AI is unfamiliar with the specifics and details of our project, its margin of error is much higher when writing words vs code, and the AI’s writing style is uniquely awkward.  It is simply easier to write it ourselves.
