@@ -1,1 +1,2 @@
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/db043f44-888b-4835-ba74-3b35d9967fac">
+The configuration on the Android emulator is not correct to use the microphone which results in the server not returning the transcribed text. 
