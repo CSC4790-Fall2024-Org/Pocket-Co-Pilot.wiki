@@ -7,6 +7,8 @@
 | 9/18 | Sprint 1 retrospective | IC  | 15 |
 | 9/20 | Sprint planning and task allocation | OC  | 60  |
 | 9/29 | Checking up on progress and determining progress for next week | OC  | 60  |
+| 10/6 | Finishing deficiencies in release 2 and ensuring everything prepared for release 2 demo | OC  | 60  |
+
 
 
 
