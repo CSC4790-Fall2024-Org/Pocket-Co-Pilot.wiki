@@ -19,6 +19,13 @@
 | 9/27  | Figuring out issues with tutorial and working through it | IC  | 30 |
 | 9/29  | Sprint planning to distribute tasks | OC  | 30 |
 | 9/30  | Continuing the tutorial and setting up google cloud API | IC  | 30 |
-| 10/1  | Set up google cloud and working towards finishing tutorial | OC  | 30 |
+| 10/1  | Finished the tutorial and attempted to get running on personal device | OC  | 60 |
+| 10/2  | Talk about where project should be at end of release 2 | IC  | 30 |
+| 10/3  | Issues in code with compatibility and expo modules that are throwing errors  | OC  | 60 |
+| 10/4  | Reinstall expo modules, move files over and resolve expo issues | IC  | 45 |
+| 10/4  | Reinstall expo modules, move files over and resolve expo issues | OC  | 60 |
+| 10/5  | Debug issues with network and inability of server and expo client to connect | OC  | 60 |
+| 10/6  | Install android emulator, try to get api working from input from emulator, pivot to using hardcoded audio from .wav file to test api connection with app, get it working | OC  | 240 |
+
 
 
