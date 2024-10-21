@@ -18,3 +18,7 @@
 | 9/29  | Task distribution and sprint planning | OC  | 30 |
 | 9/30  | Continued walkthrough of API use | IC  | 40 |
 | 10/2  | Did writeups on AI Usage and Velocity | OC  | 30 |
+| 10/3  | Resolve issues with expo and API returns  | OC  | 40 |
+| 10/4  | Reinstall expo modules and resolve expo issues | OC  | 60 |
+| 10/5  | Debug issues API returns | OC  | 30 |
+| 10/6  | Assist with android emulator and API connections to present a working release 2 | OC  | 200 |
