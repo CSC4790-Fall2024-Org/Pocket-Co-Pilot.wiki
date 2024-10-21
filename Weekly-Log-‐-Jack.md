@@ -26,6 +26,8 @@
 | 10/4  | Reinstall expo modules, move files over and resolve expo issues | OC  | 60 |
 | 10/5  | Debug issues with network and inability of server and expo client to connect | OC  | 60 |
 | 10/6  | Install android emulator, try to get api working from input from emulator, pivot to using hardcoded audio from .wav file to test api connection with app, get it working | OC  | 240 |
+| 10/9  | Peer review Evaluation | OC  | 30 |
+
 
 
 
