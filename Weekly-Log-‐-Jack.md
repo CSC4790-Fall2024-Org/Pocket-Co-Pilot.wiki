@@ -27,6 +27,12 @@
 | 10/5  | Debug issues with network and inability of server and expo client to connect | OC  | 60 |
 | 10/6  | Install android emulator, try to get api working from input from emulator, pivot to using hardcoded audio from .wav file to test api connection with app, get it working | OC  | 240 |
 | 10/9  | Peer review Evaluation | OC  | 30 |
+| 10/21  | Writing down all deliverables for demo 3 | IC  | 45 |
+| 10/22  | Debug issues with expo trying to install various work arounds | OC  | 30 |
+| 10/23  | Continue debugging issues with expo | IC  | 45 |
+| 10/24  | Office hours talking about problems with expo and known work arounds | OC  | 30 |
+| 10/25  | Reinitialize all code and rebuild the project | IC  | 45 |
+
 
 
 
