@@ -9,6 +9,7 @@
 | 9/29 | Checking up on progress and determining progress for next week | OC  | 60  |
 | 10/6 | Finishing deficiencies in release 2 and ensuring everything is prepared for release 2 demo | OC  | 60  |
 | 10/9 | Release 2 Retrospective | OC  | 30  |
+| 10/26 | Standup and sprint planning, debugging | OC  | 45  |
 
 
 
