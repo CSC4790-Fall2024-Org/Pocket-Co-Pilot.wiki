@@ -23,6 +23,7 @@
 | 10/5  | Debug issues API returns | OC  | 30 |
 | 10/6  | Assist with android emulator and API connections to present a working release 2 | OC  | 200 |
 | 10/9  | Peer review Evaluation | OC  | 30 |
+| 10/21  | Refine deliverables for release 3 | OC  | 30 |
 | 10/23  | Explore use of a web scraper for getting weather and airport info | IC  | 45 |
 | 10/24  | Research about and begin implementing web scraper | OC  | 100 |
 | 10/25  | Refine web scraper | IC  | 45 |
