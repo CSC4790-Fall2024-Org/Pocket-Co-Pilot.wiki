@@ -32,6 +32,10 @@
 | 10/23  | Continue debugging issues with expo | IC  | 45 |
 | 10/24  | Office hours talking about problems with expo and known work arounds | OC  | 30 |
 | 10/25  | Reinitialize all code and rebuild the project | IC  | 45 |
+| 10/28  | Attempt to solve server issues | IC  | 45 |
+| 10/30  | Install postman and install ngrok to mitigate server issues eventually getting it to work | OC  | 90 |
+| 10/30  | working to set up ngrok for tunneling into application | IC  | 45 |
+
 
 
 
