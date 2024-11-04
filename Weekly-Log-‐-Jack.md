@@ -35,6 +35,10 @@
 | 10/28  | Attempt to solve server issues | IC  | 45 |
 | 10/30  | Install postman and install ngrok to mitigate server issues eventually getting it to work | OC  | 90 |
 | 10/30  | working to set up ngrok for tunneling into application | IC  | 45 |
+| 11/1  | Testing functionality of the program | OC  | 45 |
+| 11/3  | Writing program for the airplane alphabet translation | OC  | 60 |
+
+
 
 
 
