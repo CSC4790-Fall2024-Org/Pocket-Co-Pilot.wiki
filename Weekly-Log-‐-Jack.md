@@ -37,6 +37,9 @@
 | 10/30  | working to set up ngrok for tunneling into application | IC  | 45 |
 | 11/1  | Testing functionality of the program | OC  | 45 |
 | 11/3  | Writing program for the airplane alphabet translation | OC  | 60 |
+| 11/4  | writing text to speech function | IC  | 45 |
+| 11/6  | Debug text to speech and try to connect code to backend | IC  | 45 |
+
 
 
 
