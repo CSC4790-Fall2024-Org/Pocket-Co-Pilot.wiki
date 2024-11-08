@@ -33,4 +33,5 @@
 | 11/1  | Testing web scraper returns | OC  | 25 |
 | 11/3  | Correcting minor errors in web scraper and expanding return functionality | OC  | 30 |
 | 11/4  | Begin work on input processing for scraper | IC  | 45 |
-| 11/6  | Continuing work on input processing| IC  | 45 |
+| 11/6  | Continuing work on input processing | IC  | 45 |
+| 11/7  | Begin research and work on return from web scraper ] OC | 60 |
