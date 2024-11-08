@@ -27,3 +27,10 @@
 | 10/23  | Explore use of a web scraper for getting weather and airport info | IC  | 45 |
 | 10/24  | Research about and begin implementing web scraper | OC  | 100 |
 | 10/25  | Refine web scraper | IC  | 45 |
+| 10/28  | Switch web pages utilized and begin sorting HTML | IC  | 45 |
+| 10/30  | Continuing work on web scraper | OC  | 50 |
+| 10/30  | Continuing work on web scraper | IC  | 45 |
+| 11/1  | Testing web scraper returns | OC  | 25 |
+| 11/3  | Correcting minor errors in web scraper and expanding return functionality | OC  | 30 |
+| 11/4  | Begin work on input processing for scraper | IC  | 45 |
+| 11/6  | Continuing work on input processing| IC  | 45 |
