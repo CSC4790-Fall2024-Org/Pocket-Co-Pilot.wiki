@@ -39,6 +39,12 @@
 | 11/3  | Writing program for the airplane alphabet translation | OC  | 60 |
 | 11/4  | writing text to speech function | IC  | 45 |
 | 11/6  | Debug text to speech and try to connect code to backend | IC  | 45 |
+| 11/8  | Get the text to speech working | IC  | 45 |
+| 11/10  | work to integrate queries about airport info to the transcribed speech | OC  | 60 |
+| 11/11  | continue working to integrate queries about airport info to the transcribed speech | IC  | 45 |
+
+
+
 
 
 
