@@ -42,6 +42,9 @@
 | 11/8  | Get the text to speech working | IC  | 45 |
 | 11/10  | work to integrate queries about airport info to the transcribed speech | OC  | 60 |
 | 11/11  | continue working to integrate queries about airport info to the transcribed speech | IC  | 45 |
+| 11/12  | setup of Gemini to handle airport info requests | OC  | 60 |
+| 11/13  | Mitigate upgrade of expo | IC  | 45 |
+
 
 
 
