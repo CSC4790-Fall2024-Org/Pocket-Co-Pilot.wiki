@@ -35,3 +35,8 @@
 | 11/4  | Begin work on input processing for scraper | IC  | 45 |
 | 11/6  | Continuing work on input processing | IC  | 45 |
 | 11/7  | Begin research and work on return from web scraper ] OC | 60 |
+| 11/8  | Finish string processing on scraper | IC  | 45 |
+| 11/10  | Begin transition web scraper to National Weather Service API | OC  | 90 |
+| 11/11  | Recieve and return airport into requests | IC  | 45 |
+| 11/12  | Continue API transition | OC  | 45 |
+| 11/13  | Troubleshoot airport info | IC  | 45 |
