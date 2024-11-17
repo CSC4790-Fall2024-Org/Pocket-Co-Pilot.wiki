@@ -1,5 +1,5 @@
-![image](https://github.com/user-attachments/assets/db043f44-888b-4835-ba74-3b35d9967fac)
-* The configuration on the Android emulator is not correct to use the microphone which results in the server not returning the transcribed text. 
+Mitigate issue with undefined request if button is pressed but there is nothing to send, object is sent to frontend which breaks app
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/1c64bc96-cbf0-416d-970d-7b78d7269cf3">
+![image](https://github.com/user-attachments/assets/8cb5cfba-6234-4cc9-a45c-c8bfafbb180f)
 
-![image](https://github.com/user-attachments/assets/55fc3e2f-04b9-4041-8073-063ef8f6f5ae)
-* Glitch with the API that splits the message up and doesn't complete the entire message.
+
