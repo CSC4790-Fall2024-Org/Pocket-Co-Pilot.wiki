@@ -44,6 +44,12 @@
 | 11/11  | continue working to integrate queries about airport info to the transcribed speech | IC  | 45 |
 | 11/12  | setup of Gemini to handle airport info requests | OC  | 60 |
 | 11/13  | Mitigate upgrade of expo | IC  | 45 |
+| 11/15  | Implement Gemini calls for airport info | OC  | 60 |
+| 11/17  | Finish integrating with Gemini and finding out it doesn't give valid returns | OC  | 120 |
+| 11/13  | Integrate with openai, aviation api, national weather service API, do various testing, alpha testing, update ui, get ready for release 3, release 3 presentation | OC  | 300 |
+
+
+
 
 
 
