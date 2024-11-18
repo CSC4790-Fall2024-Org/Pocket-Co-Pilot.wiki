@@ -12,6 +12,7 @@
 | 10/26 | Standup and sprint planning, debugging | OC  | 45  |
 | 11/3 | planning integration of speech to text and API call | OC  | 45  |
 | 11/10 | talking about integration plan for transcribed speech and airport info queries | OC  | 45  |
+| 11/17 | Get ready for release 3 | OC  | 45  |
 
 
 
