@@ -47,6 +47,8 @@
 | 11/15  | Implement Gemini calls for airport info | OC  | 60 |
 | 11/17  | Finish integrating with Gemini and finding out it doesn't give valid returns | OC  | 120 |
 | 11/13  | Integrate with openai, aviation api, national weather service API, do various testing, alpha testing, update ui, get ready for release 3, release 3 presentation | OC  | 300 |
+| 11/22 | Work on the poster | IC  | 45 |
+| 11/25  | Continue work on poster and refactor ui | OC  | 60 |
 
 
 
