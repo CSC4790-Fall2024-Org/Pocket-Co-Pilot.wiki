@@ -49,6 +49,8 @@
 | 11/13  | Integrate with openai, aviation api, national weather service API, do various testing, alpha testing, update ui, get ready for release 3, release 3 presentation | OC  | 300 |
 | 11/22 | Work on the poster | IC  | 45 |
 | 11/25  | Continue work on poster and refactor ui | OC  | 60 |
+| 12/1  | Finish Help Button, make button bigger, fix issue with object sent to front end | OC  | 60 |
+
 
 
 
