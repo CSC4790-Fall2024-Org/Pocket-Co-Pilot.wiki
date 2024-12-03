@@ -50,6 +50,8 @@
 | 11/22 | Work on the poster | IC  | 45 |
 | 11/25  | Continue work on poster and refactor ui | OC  | 60 |
 | 12/1  | Finish Help Button, make button bigger, fix issue with object sent to front end | OC  | 60 |
+| 12/2  | Revise abstract, lightning talk slides, and poster | IC  | 60 |
+
 
 
 
