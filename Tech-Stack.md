@@ -10,14 +10,16 @@
 - Visual Studio Code
 
 **Programming Languages:**
-- JavaScript
+- Typescript
 
 **Third-Party:**
 - React Native
-- AWS Amplify
-- [Airport Info](https://rapidapi.com/Active-api/api/airport-info)
+- Express Node
+- Expo Go
+- Ngrok
+- [Google Cloud](https://console.cloud.google.com/apis/api/speech.googleapis.com/metrics?hl=en&project=pocket-co-pilot-speech-to-text)
+- [Aviation API](https://docs.aviationapi.com/)
 - [Weather](https://www.weather.gov/documentation/services-web-api)
-- [Closest Airport](https://www.xweather.com/docs/weather-api)
 - [ChatGPT](https://platform.openai.com/docs/api-reference)
 
 **Data:**
