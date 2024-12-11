@@ -1,5 +1,3 @@
-I'll convert the document content to a clean, well-formatted Markdown document:
-
 # Pocket Co-Pilot Senior Project Report
 
 ## 1. Final Artifact Links
@@ -17,7 +15,7 @@ I'll convert the document content to a clean, well-formatted Markdown document:
 [Project Board](https://github.com/orgs/CSC4790-Fall2024-Org/projects/9)
 
 ### 1.5 Final Demo Video
-[Demo Video](8-PocketCoPilot - OneDrive)
+[Demo Video](https://villanova-my.sharepoint.com/personal/koberm01_villanova_edu/_layouts/15/onedrive.aspx?e=5%3Ade948758f72e47ac9adf024532ee1508&sharingv2=true&fromShare=true&at=9&CT=1733945352234&OR=OWA%2DNT%2DMail&CID=57f2b237%2D4c96%2D3f4e%2D6e90%2D5bb3028de0f2&id=%2Fpersonal%2Fkoberm01%5Fvillanova%5Fedu%2FDocuments%2F2024%20Senior%20Projects%2F8%2DPocketCoPilot&FolderCTID=0x012000B70BE31F53831540A470AE4DBB616FA0&view=0)
 
 ## 2. Requirements
 
@@ -62,20 +60,24 @@ The core of our application is the expo client, ngrok tunnel, and express server
 [Tech Stack](https://github.com/CSC4790-Fall2024-Org/Pocket-Co-Pilot/wiki/Tech-Stack)
 
 ### 6.2 Implementation Challenges
-
-We experienced several issues during implementation:
-
-- We are heavily reliant on Expo Go which works on a Push model that only supports the most current version. During one of our sprints in release 3, Expo Go updated which broke our entire application. This required us to completely remake and reinitialize the application.
-- There was an issue with communication between our Expo Go client and our Express server. This required us to employ ngrok which tunneled to our local Express server.
-- There was an issue discovering the exact audio type that was recorded on the local device. This was mitigated through extensive testing and outputting of the audio file recorded.
+We experienced several issues during implementation. We are heavily reliant on Expo Go which works on a Push model that only supports the most current version. During one of our sprints in release 3, Expo Go updated which broke our entire application. This required us to completely remake and reinitialize the application. There was also an issue with communication between our Expo Go client and our Express server. This required us to employ ngrok which tunneled to our local Express server. There was an issue discovering the exact audio type that was recorded on the local device. This was mitigated through extensive testing and outputting of the audio file recorded.
 
 ### 6.3 Code Samples
+![image](https://github.com/user-attachments/assets/38fee7ba-3a66-49b7-8c6f-eabe08f2d71e)
 
-*Note: Specific code samples were not provided in the original document.*
+This is the connection to the ngrok server.
+
+![image](https://github.com/user-attachments/assets/ab42d25a-f9f6-4d67-925b-6cbc917784b5)
+
+This determines the exact audio type in relation to the local device’s OS.
+
 
 ### 6.4 User Interface
+![image](https://github.com/user-attachments/assets/85269c7d-59a3-4667-96fd-a2ae6867774d)
+![image](https://github.com/user-attachments/assets/1ce73177-f572-4676-acb9-ee079f3d7405)
+![IMG_4249](https://github.com/user-attachments/assets/bd130357-db7c-4057-987e-eefb31a3bc1c)
 
-*No details were provided in the original document.*
+
 
 ## 7. Testing
 
