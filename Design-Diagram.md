@@ -1,1 +1,2 @@
-<img width="446" alt="image" src="https://github.com/user-attachments/assets/241a5c98-0752-43cd-a42f-0c9d3767049d">
+
+![Pocket Co-pilot drawio (1)](https://github.com/user-attachments/assets/6fe931c3-fe41-4a78-9762-7e24e2e5ed19)
